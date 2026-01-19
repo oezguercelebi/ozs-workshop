@@ -1,18 +1,18 @@
 # Oz's Workshop
 
 ```
-                        ___
-                       /\  \
-      ___             /::\  \
-     /\__\           /:/\:\__\
-    /:/__/          /:/ /:/  /
-   /::\  \         /:/_/:/  /
-   \/\:\  \        \:\/:/  /
-      \:\__\        \::/__/
-       \/__/         ~~
+            *
+        .      *
+           ~  .
+       .---===---.
+       | o  ~  _ |
+       |  ~  o   |
+       | _ ~~ o  |
+        \       /
+         \_____/
+          |_|_|
 
-   THE WIZARD'S WORKSHOP
-   ----------------------
+    THE WIZARD'S WORKSHOP
    "Pay no attention to the
     man behind the curtain"
 ```
