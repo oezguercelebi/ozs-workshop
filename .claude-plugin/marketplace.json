@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ozs-workshop",
+  "description": "The Wizard's Workshop - Enchanted plugins for Claude Code by Oz. Enter through the emerald gates.",
+  "owner": {
+    "name": "Oezguer Celebi",
+    "email": "oz@wizard.dev"
+  },
+  "plugins": [
+    {
+      "name": "memento",
+      "description": "Context simulator and token optimizer. Know exactly what you're loading before you hit rate limits. 'Don't believe his lies.' - But believe your token counter.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Oezguer Celebi",
+        "email": "oz@wizard.dev"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/oezguercelebi/memento-plugin.git"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/oezguercelebi/memento-plugin",
+      "tags": ["tokens", "context", "optimization", "memory"]
+    }
+  ]
+}
